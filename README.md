@@ -20,7 +20,7 @@ In Cameroon, I led my school's **digital transformation**: LAN/WLAN network, wor
 | --- | --- |
 | Windows Server | Active Directory, GPO, DFS, DHCP/DNS, Server Core, RSAT |
 | Linux | Ubuntu Server, Samba AD, mdadm RAID, CUPS, SSH |
-| Réseau · Networking | Cisco IOS, VLAN 802.1Q, DTP, STP, EtherChannel, HSRP, RIP, inter-VLAN routing, VLSM, IPv4/IPv6 |
+| Réseau · Networking | Cisco IOS, VLAN 802.1Q, VTP, DTP, Rapid PVST+, EtherChannel LACP/PAgP, HSRP v2, IP SLA, floating static routes, RIP, inter-VLAN routing, VLSM, IPv4/IPv6 |
 | Virtualisation & cloud | Hyper-V, SCVMM, Microsoft Azure (VNet, peering, private DNS, App Service) |
 | Scripts | PowerShell, Bash, Python, SQL / PostgreSQL |
 
@@ -35,9 +35,9 @@ Internet ── Cisco 1921 ──trunk── Netgear GS308E
 
 ### 📌 Projets · Projects
 
+- **[limoilou-tech-reseau](https://github.com/dzplacide/limoilou-tech-reseau)** — réseau d'entreprise redondant Cisco : VLSM, VTP, EtherChannel, Rapid PVST+, HSRP v2, IP SLA, tests de basculement · redundant Cisco enterprise network with failover tests
 - **[homelab](https://github.com/dzplacide/homelab)** — schéma, plan d'adressage et journal de bord · diagram, addressing plan and build log
-- **[powershell-ad-scripts](https://github.com/dzplacide/powershell-ad-scripts)** — automatisation Active Directory · AD automation
-- **[samba-ad-ubuntu](https://github.com/dzplacide/samba-ad-ubuntu)** — scripts Bash pour Samba AD · Bash scripts for Samba AD
+- **[dzplacide.github.io](https://dzplacide.github.io)** — mon portfolio bilingue · my bilingual portfolio
 
 ### 📫 Contact
 
